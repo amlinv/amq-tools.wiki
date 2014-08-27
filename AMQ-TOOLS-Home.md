@@ -36,3 +36,5 @@ Here is the list of tools currently implemented:
 `amq-tool ProgrammableTool produce queue tcp://localhost:61616 abc -HCorrelationID=123`
 
 `amq-tool QueueProducer tcp://localhost:61616 abc`
+
+`seq 1 100 | amq-tool ProgrammableTool produce queue tcp://localhost:61616 oneHundred`
