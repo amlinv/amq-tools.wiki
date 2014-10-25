@@ -19,6 +19,7 @@ See the documentation for individual tools for more information.
 # Current Tools
 Here is the list of tools currently implemented:
 * DestroyDestination - remove a destination from the broker.
+* DumpMessageFile - dump the contents of a message file.
 * FloodConnections - create large numbers of connections.
 * ProgrammableTool
 * QueueConsumer - consume messages from a Queue and display on standard output.
@@ -38,3 +39,7 @@ Here is the list of tools currently implemented:
 `amq-tool QueueProducer tcp://localhost:61616 abc`
 
 `seq 1 100 | amq-tool ProgrammableTool produce queue tcp://localhost:61616 oneHundred`
+
+`amq-tool ProgrammableTool consume queue ofile tcp://localhost:61616 abc`
+
+`amq-tool ProgrammableTool produce queue ofile tcp://localhost:61616 abc`
