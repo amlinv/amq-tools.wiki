@@ -30,9 +30,9 @@
 
 ## Examples
 
-`ProgrammableTool consume tcp://localhost:61616 abc`  
-`ProgrammableTool consume topic tcp://localhost:61616 abc`  
-`ProgrammableTool consume -fmsg.dat ofile tcp://localhost:61616 ActiveMQ.DLQ`
+`ProgrammableTool consume tcp://localhost:61616 queue abc`  
+`ProgrammableTool consume topic tcp://localhost:61616 queue abc`  
+`ProgrammableTool consume -fmsg.dat ofile tcp://localhost:61616 queue ActiveMQ.DLQ`
 
 
 # QueueConsumer
