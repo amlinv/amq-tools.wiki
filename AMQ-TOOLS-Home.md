@@ -12,7 +12,7 @@ Here's how I install the tools; note the prerequisites of ~/lib and ~/bin direct
 # Running the Tools
 General syntax for running any tool:
 
-amq-tool <tool-name> <amq-url> <destination-name>
+amq-tool \<tool-name\> \<amq-url\> \<destination-name\>
 
 See the documentation for individual tools for more information.
 
